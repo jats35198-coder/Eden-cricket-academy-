@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Eden Cricket Academy</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #07130a;
+            color: white;
+        }
+
+        header {
+            background: #0b5d1e;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin: 8px 0 0;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: linear-gradient(135deg, #0b5d1e, #031006);
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #d8ffd8;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 30px;
+            background: #19c43b;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 18px;
+            box-shadow: 0 0 20px #19c43b;
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #102416;
+            padding: 25px;
+            border-radius: 15px;
+            width: 280px;
+            border: 1px solid #1d7a31;
+        }
+
+.card {
+
+    transition: 0.3s;
+    box-shadow: 0 0 15px #00ff66;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px #00ff66;
+}
+
+        .card h3 {
+            color: #19c43b;
+        }
+
+        footer {
+            background: #041007;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏏 Eden Cricket Academy</h1>
+    <p>Learn • Train • Perform</p>
+</header>
+
+<section class="hero">
+    <h2>Become a Better Cricketer 🏏</h2>
+
+    <p>Professional cricket training for the next generation.</p>
+
+    <p>📍 Bhilwara, Rajasthan, India</p>
+    <p>⏰ Monday to Saturday | 4:00 AM – 7:00 AM</p>
+
+    <p>💰 Monthly Fees: ₹2,000</p>
+    <p>📝 Admission Fees: ₹5,000</p>
+
+    <a href="#programs" class="button">🏏 Join Academy</a>
+
+    <br><br>
+
+    <a href="tel:+918824987347" class="button">📞 Call Academy</a>
+
+    <br><br>
+
+    <a href="https://wa.me/918875519824" class="button">💬 WhatsApp</a>
+</section><section class="hero">
+    <h2>Become a Better Cricketer 🏏</h2>
+
+    <p>Professional cricket training for the next generation.</p>
+
+    <p>📍 Bhilwara, Rajasthan, India</p>
+    <p>⏰ Monday to Saturday | 4:00 AM – 7:00 AM</p>
+
+    <p>💰 Monthly Fees: ₹2,000</p>
+    <p>📝 Admission Fees: ₹5,000</p>
+
+    <a href="#programs" class="button">🏏 Join Academy</a>
+
+    <br><br>
+
+    <a href="tel:+918824987347" class="button">📞 Call Academy</a>
+
+    <br><br>
+
+    <a href="https://wa.me/918875519824" class="button">💬 WhatsApp</a>
+</section>
+
+<section class="section" id="programs">
+    <h2>🏆 Training Programs</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🏏 Batting</h3>
+            <p>Improve your technique, timing and shot selection.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Fast Bowling</h3>
+            <p>Work on speed, accuracy, technique and fitness.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧤 Fielding</h3>
+            <p>Develop catching, throwing and athletic fielding skills.</p>
+        </div>
+
+    </div>
+</section>
+<section class="section">
+  <h2>🏏 Join Eden Cricket Academy</h2>
+
+  <form onsubmit="joinAcademy(event)">
+    <input type="text" placeholder="Player Name" required>
+    <input type="number" placeholder="Age" required>
+    
+    <select required>
+      <option value="">Select Skill</option>
+      <option>Batting</option>
+      <option>Bowling</option>
+      <option>All Rounder</option>
+    </select>
+
+    <input type="tel" placeholder="Mobile Number" required>
+    <input type="text" placeholder="City" required>
+
+    <button type="submit" class="button">Submit Application</button>
+  </form>
+</section>
+<section class="section">
+    <h2>👨‍🏫 About Our Academy</h2>
+
+    <p>
+        Eden Cricket Academy is focused on developing cricket skills,
+        discipline, fitness and confidence in young players.
+    </p>
+</section>
+  <section class="section">
+    <h2>🏏 Our Coach</h2>
+
+    <div class="card">
+        <h3>🏆 Abhimanyu Mathur</h3>
+
+        <p>⭐ Experienced Cricket Coach & Former Player</p>
+        <p>🏏 4 consecutive years of Ranji Camp experience</p>
+        <p>🎯 Ranji Camp highest wicket-taker</p>
+        <p>🔥 Rajasthan Premier League (RPL) Player</p>
+        <p>🇮🇳 Represented Rajasthan for 6–7 consecutive years</p>
+    </div>
+  </section>
+<section class="section">
+    <h2>🏏 Training & Fees</h2>
+
+    <p>💰 Monthly Fees: ₹2,000</p>
+    <p>🎟️ Admission Fees: ₹5,000</p>
+    <p>⏰ Training Time: 4:00 AM – 7:00 AM</p>
+    <p>📅 Training Days: Monday to Saturday</p>
+    <p>📍 Location: Bhilwara, Rajasthan, India</p>
+</section>
+  <section class="section">
+    <h2>📍 Our Location</h2>
+
+    <p>🏏 Eden Cricket Academy</p>
+    <p>📍 Bhilwara, Rajasthan, India</p>
+
+    <a href="https://maps.app.goo.gl/8SaUMdkoDHvnPEXP7"
+       target="_blank"
+       class="button">
+       📍 View Location on Google Maps
+    </a>
+  </section>
+  <section class="section">
+    <h2>📞 Contact Us</h2>
+
+    <p>🏏 Eden Cricket Academy</p>
+    <p>📍 Location: Bhilwara, Rajasthan, India</p>
+    <p>📞 Call: +91 88249 87347</p>
+<p>💬 WhatsApp: +91 88755 19824</p>
+    <p>📧 Email: edencricketacademy@gmail.com</p>
+
+    <a href="tel:+918824987347" class="button">📞 Call Academy</a>
+
+    <a href="https://wa.me/918875519824" class="button">💬 WhatsApp</a>
+  </section>
+
+<footer>
+    <p>© 2026 Eden Cricket Academy</p>
+</footer>
+<script>
+function joinAcademy(event) {
+  event.preventDefault();
+  alert("Application submitted! 🏏🔥 Welcome to Eden Cricket Academy.");
+}
+</script>
+</body>
+</html>
